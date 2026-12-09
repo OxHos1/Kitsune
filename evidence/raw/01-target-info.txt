@@ -1,0 +1,2 @@
+$ nxc smb 10.1.239.67
+SMB                      10.1.239.67     445    DC01             [*] Windows 11 / Server 2025 Build 26100 x64 (name:DC01) (domain:kitsune.local) (signing:True) (SMBv1:False) (Null Auth:True) (DC:True)

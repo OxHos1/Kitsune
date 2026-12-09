@@ -1,0 +1,13 @@
+$ bloodyad -d kitsune.local -u ranch -p "R@nch2026!" -H 10.1.239.67 -t 30 get writable
+
+distinguishedName: CN=S-1-5-11,CN=ForeignSecurityPrincipals,DC=kitsune,DC=local
+permission: WRITE
+
+distinguishedName: CN=ranch,CN=Users,DC=kitsune,DC=local
+permission: WRITE
+
+distinguishedName: DC=kitsune.local,CN=MicrosoftDNS,DC=DomainDnsZones,DC=kitsune,DC=local
+permission: CREATE_CHILD
+
+distinguishedName: DC=_msdcs.kitsune.local,CN=MicrosoftDNS,DC=ForestDnsZones,DC=kitsune,DC=local
+permission: CREATE_CHILD

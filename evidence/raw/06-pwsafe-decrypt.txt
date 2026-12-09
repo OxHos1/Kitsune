@@ -1,0 +1,27 @@
+$ python3 decrypt_psafe.py loot/logins.psafe3 hellokitty
+[*] iter=327680 salt=58bbd8a77bbd30d4... eof=b'PWS3-EOFPWS3-EOF' crypt_len=640
+[+] password verified
+[+] header fields: [('0x0', b'\x11\x03'), ('0x1', b'\xe6\x96J\x8bl\\Gv\x9aP\xaeB\x8br\x8a8'), ('0x2', b''), ('0x4', b'\xeeU\xcdj'), ('0x13', b'\xeeU\xcdj'), ('0x7', b'root'), ('0x8', b'kali'), ('0x6', b'pwsafe v1.26')]
+
+===== RECORD 1 =====
+  Title: 'SQL Credentials'
+  Username: 'root'
+  Password: 'a%KlRhqbuRgL'
+  [UUID]: 'r7ǫڢJV�m\x137��<�'
+  [0x7]: '�T�j'
+
+===== RECORD 2 =====
+  Title: 'Duo Login'
+  Username: 'admin'
+  Password: 'I#zmE{z[n3HM'
+  Email: 'admin@kitsune.local'
+  [UUID]: '�\x0b9�V#B\x08��&\x08�+\x0ci'
+  [0x7]: '�T�j'
+
+===== RECORD 3 =====
+  Title: 'Network Credentials'
+  Username: 'ranch'
+  Password: 'R@nch2026!'
+  Email: 'ranch@kitsune.local'
+  [UUID]: '���{ˣMϭ0�b��i�'
+  [0x7]: '�T�j'

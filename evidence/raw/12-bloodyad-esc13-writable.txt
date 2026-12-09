@@ -1,0 +1,18 @@
+$ bloodyad -d kitsune.local -u ranch -k ccache=ranch.ccache -H DC01.kitsune.local -i 10.1.239.67 get writable
+
+distinguishedName: CN=S-1-5-11,CN=ForeignSecurityPrincipals,DC=kitsune,DC=local
+permission: WRITE
+
+distinguishedName: CN=ranch,CN=Users,DC=kitsune,DC=local
+permission: WRITE
+
+distinguishedName: CN=schlop,CN=Users,DC=kitsune,DC=local
+permission: CREATE_CHILD; WRITE
+OWNER: WRITE
+DACL: WRITE
+
+distinguishedName: DC=kitsune.local,CN=MicrosoftDNS,DC=DomainDnsZones,DC=kitsune,DC=local
+permission: CREATE_CHILD
+
+distinguishedName: DC=_msdcs.kitsune.local,CN=MicrosoftDNS,DC=ForestDnsZones,DC=kitsune,DC=local
+permission: CREATE_CHILD

@@ -1,0 +1,17 @@
+$ nxc smb 10.1.239.67 -u "" -p "" --shares
+SMB                      10.1.239.67     445    DC01             [*] Windows 11 / Server 2025 Build 26100 x64 (name:DC01) (domain:kitsune.local) (signing:True) (SMBv1:False) (Null Auth:True) (DC:True)
+SMB                      10.1.239.67     445    DC01             [+] kitsune.local\: 
+SMB                      10.1.239.67     445    DC01             [-] Error enumerating shares: STATUS_ACCESS_DENIED
+
+$ nxc smb 10.1.239.67 -u guest -p "" --shares
+SMB                      10.1.239.67     445    DC01             [*] Windows 11 / Server 2025 Build 26100 x64 (name:DC01) (domain:kitsune.local) (signing:True) (SMBv1:False) (Null Auth:True) (DC:True)
+SMB                      10.1.239.67     445    DC01             [+] kitsune.local\guest: 
+SMB                      10.1.239.67     445    DC01             [*] Enumerated shares
+SMB                      10.1.239.67     445    DC01             Share           Permissions            Remark
+SMB                      10.1.239.67     445    DC01             -----           -----------            ------
+SMB                      10.1.239.67     445    DC01             ADMIN$                                 Remote Admin
+SMB                      10.1.239.67     445    DC01             C$                                     Default share
+SMB                      10.1.239.67     445    DC01             Files           READ                   Global file share
+SMB                      10.1.239.67     445    DC01             IPC$            READ                   Remote IPC
+SMB                      10.1.239.67     445    DC01             NETLOGON                               Logon server share 
+SMB                      10.1.239.67     445    DC01             SYSVOL                                 Logon server share 

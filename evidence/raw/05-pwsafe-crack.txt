@@ -1,0 +1,4 @@
+$ john --show --format=pwsafe loot/psafe.hash
+login:hellokitty
+
+1 password hash cracked, 0 left

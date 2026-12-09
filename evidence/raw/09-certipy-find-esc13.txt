@@ -1,0 +1,100 @@
+Certipy v5.1.0 - by Oliver Lyak (ly4k)
+
+[*] Finding certificate templates
+[*] Found 34 certificate templates
+[*] Finding certificate authorities
+[*] Found 1 certificate authority
+[*] Found 12 enabled certificate templates
+[*] Finding issuance policies
+[*] Found 16 issuance policies
+[*] Found 1 OID linked to a template
+[*] Retrieving CA configuration for 'kitsune-DC01-CA' via RRP
+[*] Successfully retrieved CA configuration for 'kitsune-DC01-CA'
+[*] Checking web enrollment for CA 'kitsune-DC01-CA' @ 'DC01.kitsune.local'
+[!] Error checking web enrollment: timed out
+[!] Use -debug to print a stacktrace
+[!] Error checking web enrollment: timed out
+[!] Use -debug to print a stacktrace
+[*] Enumeration output:
+Certificate Authorities
+  0
+    CA Name                             : kitsune-DC01-CA
+    DNS Name                            : DC01.kitsune.local
+    Certificate Subject                 : CN=kitsune-DC01-CA, DC=kitsune, DC=local
+    Certificate Serial Number           : 23E87814E94E648848405CFD9514BD14
+    Certificate Validity Start          : 2026-10-12 21:14:31+00:00
+    Certificate Validity End            : 2125-10-12 21:24:31+00:00
+    Web Enrollment
+      HTTP
+        Enabled                         : False
+      HTTPS
+        Enabled                         : False
+    User Specified SAN                  : Disabled
+    Request Disposition                 : Issue
+    Enforce Encryption for Requests     : Enabled
+    Active Policy                       : CertificateAuthority_MicrosoftDefault.Policy
+    Permissions
+      Owner                             : KITSUNE.LOCAL\Administrators
+      Access Rights
+        ManageCa                        : KITSUNE.LOCAL\Administrators
+                                          KITSUNE.LOCAL\Domain Admins
+                                          KITSUNE.LOCAL\Enterprise Admins
+        ManageCertificates              : KITSUNE.LOCAL\Administrators
+                                          KITSUNE.LOCAL\Domain Admins
+                                          KITSUNE.LOCAL\Enterprise Admins
+        Enroll                          : KITSUNE.LOCAL\Authenticated Users
+Certificate Templates
+  0
+    Template Name                       : Kitsune-User
+    Display Name                        : Kitsune-User
+    Certificate Authorities             : kitsune-DC01-CA
+    Enabled                             : True
+    Client Authentication               : True
+    Enrollment Agent                    : False
+    Any Purpose                         : False
+    Enrollee Supplies Subject           : False
+    Certificate Name Flag               : SubjectAltRequireUpn
+                                          SubjectRequireEmail
+                                          SubjectRequireDirectoryPath
+    Enrollment Flag                     : IncludeSymmetricAlgorithms
+                                          PublishToDs
+                                          AutoEnrollment
+    Private Key Flag                    : ExportableKey
+    Extended Key Usage                  : Client Authentication
+                                          Secure Email
+                                          Encrypting File System
+    Requires Manager Approval           : False
+    Requires Key Archival               : False
+    Authorized Signatures Required      : 0
+    Schema Version                      : 2
+    Validity Period                     : 99 years
+    Renewal Period                      : 6 weeks
+    Minimum RSA Key Length              : 4096
+    Template Created                    : 2026-10-12T22:12:00+00:00
+    Template Last Modified              : 2026-10-13T00:52:56+00:00
+    Issuance Policies                   : 1.3.6.1.4.1.311.21.8.10863307.14988779.16010669.3757508.10421200.134.6077557.15214621
+    Linked Groups                       : CN=HelpDesk,CN=Users,DC=kitsune,DC=local
+    Permissions
+      Enrollment Permissions
+        Enrollment Rights               : KITSUNE.LOCAL\Domain Admins
+                                          KITSUNE.LOCAL\Domain Users
+                                          KITSUNE.LOCAL\Enterprise Admins
+      Object Control Permissions
+        Owner                           : KITSUNE.LOCAL\Administrator
+        Full Control Principals         : KITSUNE.LOCAL\Domain Admins
+                                          KITSUNE.LOCAL\Enterprise Admins
+        Write Owner Principals          : KITSUNE.LOCAL\Domain Admins
+                                          KITSUNE.LOCAL\Enterprise Admins
+        Write Dacl Principals           : KITSUNE.LOCAL\Domain Admins
+                                          KITSUNE.LOCAL\Enterprise Admins
+        Write Property Enroll           : KITSUNE.LOCAL\Domain Admins
+                                          KITSUNE.LOCAL\Domain Users
+                                          KITSUNE.LOCAL\Enterprise Admins
+    [+] User Enrollable Principals      : KITSUNE.LOCAL\Domain Users
+    [!] Vulnerabilities
+      ESC13                             : Template allows client authentication and issuance policy is linked to group 'CN=HelpDesk,CN=Users,DC=kitsune,DC=local'.
+  1
+    Template Name                       : KerberosAuthentication
+    Display Name                        : Kerberos Authentication
+    Certificate Authorities             : kitsune-DC01-CA
+    Enabled                             : True

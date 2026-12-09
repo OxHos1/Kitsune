@@ -1,0 +1,6 @@
+# Default Domain Controllers Policy - GptTmpl.inf (user rights)
+# extracted from SYSVOL (UTF-16LE -> UTF-8)
+SeBackupPrivilege = *S-1-5-32-544,*S-1-5-32-551,*S-1-5-32-549
+SeBatchLogonRight = *S-1-5-32-544,*S-1-5-32-551,*S-1-5-32-559
+SeInteractiveLogonRight = *S-1-5-32-544,*S-1-5-32-551,*S-1-5-32-548,*S-1-5-32-549,*S-1-5-32-550,*S-1-5-9
+SeRestorePrivilege = *S-1-5-32-544,*S-1-5-32-551,*S-1-5-32-549
